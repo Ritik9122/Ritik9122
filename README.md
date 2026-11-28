@@ -1,7 +1,7 @@
 
 # Hi there, I'm Ritik 👋
 
-### Computer Science Graduate | Aspiring Java Developer
+### Aspiring Software Developer | UI/UX Designer
 
 I'm a Computer Science graduate from Galgotias University with an interest in backend development, problem-solving and building practical software applications.
 
